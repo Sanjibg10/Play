@@ -144,7 +144,7 @@ function App() {
           <Button onClick={percentage} className="bg-gray-400 text-black hover:bg-gray-300">
             %
           </Button>
-          <Button onClick={() => performOperation('/')} className={`${operator === '/' && waitingForOperand ? 'bg-white text-orange-500' : 'bg-orange-500 text-white hover:bg-orange-400'}`}>
+          <Button onClick={() => performOperation('/')} className={`${operator === '/' && waitingForOperand ? 'bg-white text-green-500' : 'bg-green-500 text-white hover:bg-green-400'}`}>
             /
           </Button>
 
@@ -157,7 +157,7 @@ function App() {
           <Button onClick={() => inputDigit('9')} className="bg-gray-700 text-white hover:bg-gray-600">
             9
           </Button>
-          <Button onClick={() => performOperation('*')} className={`${operator === '*' && waitingForOperand ? 'bg-white text-orange-500' : 'bg-orange-500 text-white hover:bg-orange-400'}`}>
+          <Button onClick={() => performOperation('*')} className={`${operator === '*' && waitingForOperand ? 'bg-white text-green-500' : 'bg-green-500 text-white hover:bg-green-400'}`}>
             x
           </Button>
 
@@ -170,7 +170,7 @@ function App() {
           <Button onClick={() => inputDigit('6')} className="bg-gray-700 text-white hover:bg-gray-600">
             6
           </Button>
-          <Button onClick={() => performOperation('-')} className={`${operator === '-' && waitingForOperand ? 'bg-white text-orange-500' : 'bg-orange-500 text-white hover:bg-orange-400'}`}>
+          <Button onClick={() => performOperation('-')} className={`${operator === '-' && waitingForOperand ? 'bg-white text-green-500' : 'bg-green-500 text-white hover:bg-green-400'}`}>
             -
           </Button>
 
@@ -183,7 +183,7 @@ function App() {
           <Button onClick={() => inputDigit('3')} className="bg-gray-700 text-white hover:bg-gray-600">
             3
           </Button>
-          <Button onClick={() => performOperation('+')} className={`${operator === '+' && waitingForOperand ? 'bg-white text-orange-500' : 'bg-orange-500 text-white hover:bg-orange-400'}`}>
+          <Button onClick={() => performOperation('+')} className={`${operator === '+' && waitingForOperand ? 'bg-white text-green-500' : 'bg-green-500 text-white hover:bg-green-400'}`}>
             +
           </Button>
 
@@ -193,7 +193,7 @@ function App() {
           <Button onClick={inputDecimal} className="bg-gray-700 text-white hover:bg-gray-600">
             .
           </Button>
-          <Button onClick={calculate} className="bg-orange-500 text-white hover:bg-orange-400">
+          <Button onClick={calculate} className="bg-green-500 text-white hover:bg-green-400">
             =
           </Button>
         </div>
